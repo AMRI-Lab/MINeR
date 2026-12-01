@@ -20,7 +20,7 @@ The demo data in ``demo_data`` is slice 69 of the b=1000 shell:
 
 Metrics are computed on the full image.
 """
-# Sampling condition: each interpolated direction m must lie on the great-circle
+# bvecs sampling condition: each interpolated direction m must lie on the great-circle
 # arc between two sampled directions a and b, i.e. alpha = theta(a,m)/theta(a,b)
 # must be in [0, 1] with a small out-of-plane deviation. For the 6 -> 30 setup
 # used here, the interpolated directions are 12-41 deg from the nearest sampled
