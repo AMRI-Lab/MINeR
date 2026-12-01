@@ -7,7 +7,7 @@ A hash grid encodes `(x, y)`; a direction latent drives a hypernetwork that
 generates the first-layer weight of the base network,
 `W1 = L2norm(tanh(U V))` (paper Eq. 5), and the remaining layers are shared
 across directions. Training uses masked MSE plus a geometry-guided
-interpolation loss in the log-signal domain (Eqs. 6-9).
+interpolation loss in the log-signal domain.
 
 
 ---
